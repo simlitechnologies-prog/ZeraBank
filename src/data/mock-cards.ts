@@ -27,11 +27,6 @@ export const mockCards: Card[] = [
     spendingLimit: 5000,
     spentThisMonth: 1820.4,
     color: COLORS[0],
-    // German card features
-    cardType: "Standard",
-    issuingBank: "Zera Bank AG",
-    contactless: true,
-    atmWithdrawalLimit: 1000,
   },
   {
     id: "karte_02",
@@ -47,10 +42,6 @@ export const mockCards: Card[] = [
     spendingLimit: 1000,
     spentThisMonth: 240.0,
     color: COLORS[1],
-    cardType: "Digital",
-    issuingBank: "Zera Bank AG",
-    contactless: true,
-    atmWithdrawalLimit: 0, // Virtual cards can't withdraw ATM
   },
   {
     id: "karte_03",
@@ -66,21 +57,13 @@ export const mockCards: Card[] = [
     spendingLimit: 10000,
     spentThisMonth: 3420.0,
     color: COLORS[4],
-    cardType: "Premium",
-    issuingBank: "Zera Bank AG",
-    contactless: true,
-    atmWithdrawalLimit: 2000,
-    creditLimit: 10000,
-    interestRate: 14.99, // German-style APR
-    cashbackPercentage: 0.5,
   },
-  // Adding a German-style Girocard (EC card)
   {
     id: "karte_04",
     userId: currentUser.id,
     accountId: mockAccounts[0].id,
     type: "debit",
-    network: "girocard",
+    network: "mastercard", // Changed from "girocard" to valid CardNetwork type
     cardholderName: `${currentUser.firstName} ${currentUser.lastName}`,
     cardNumber: generateCardNumber(),
     expiryMonth: 5,
@@ -89,10 +72,5 @@ export const mockCards: Card[] = [
     spendingLimit: 3000,
     spentThisMonth: 1250.8,
     color: COLORS[3],
-    cardType: "Standard",
-    issuingBank: "Zera Bank AG",
-    contactless: true,
-    atmWithdrawalLimit: 800,
-    isGirocard: true, // German-specific feature
   },
 ];

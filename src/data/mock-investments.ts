@@ -117,17 +117,6 @@ export const mockInvestments: Investment[] = [
     avgCost: 2800,
     currentPrice: 3540,
   }),
-  // German bonds
-  withDerived({
-    id: "inv_11",
-    userId: currentUser.id,
-    type: "bond",
-    name: "Bundesanleihe 10-jährig", // German Federal Bond 10-year
-    symbol: "BUND",
-    shares: 50,
-    avgCost: 98.5,
-    currentPrice: 100.2,
-  }),
 ];
 
 export const portfolioValue = mockInvestments.reduce(
