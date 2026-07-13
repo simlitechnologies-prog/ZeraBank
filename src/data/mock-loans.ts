@@ -1,0 +1,85 @@
+import type { Loan } from "@/types";
+import { currentUser } from "./mock-users";
+
+export const mockLoans: Loan[] = [
+  {
+    id: "darlehen_01",
+    userId: currentUser.id,
+    type: "personal",
+    principal: 15000,
+    interestRate: 6.99, // German market rate (more competitive)
+    termMonths: 24,
+    monthlyPayment: 671.45,
+    remainingBalance: 9982.6,
+    status: "active",
+    nextPaymentDate: "2026-07-15T00:00:00.000Z",
+    startDate: "2025-01-15T00:00:00.000Z",
+  },
+  {
+    id: "darlehen_02",
+    userId: currentUser.id,
+    type: "auto",
+    principal: 42000,
+    interestRate: 4.99, // German auto loan rate
+    termMonths: 48,
+    monthlyPayment: 967.2,
+    remainingBalance: 31204.8,
+    status: "active",
+    nextPaymentDate: "2026-07-05T00:00:00.000Z",
+    startDate: "2024-11-05T00:00:00.000Z",
+  },
+  {
+    id: "darlehen_03",
+    userId: currentUser.id,
+    type: "business",
+    principal: 80000,
+    interestRate: 5.5, // German business loan rate
+    termMonths: 60,
+    monthlyPayment: 1527.8,
+    remainingBalance: 80000,
+    status: "pending",
+    nextPaymentDate: "2026-08-01T00:00:00.000Z",
+    startDate: "2026-06-20T00:00:00.000Z",
+  },
+  {
+    id: "darlehen_04",
+    userId: currentUser.id,
+    type: "personal",
+    principal: 5000,
+    interestRate: 7.99,
+    termMonths: 12,
+    monthlyPayment: 434.95,
+    remainingBalance: 4349.5,
+    status: "active",
+    nextPaymentDate: "2026-07-20T00:00:00.000Z",
+    startDate: "2025-08-20T00:00:00.000Z",
+  },
+  {
+    id: "darlehen_05",
+    userId: currentUser.id,
+    type: "business",
+    principal: 150000,
+    interestRate: 4.75,
+    termMonths: 84,
+    monthlyPayment: 2115.8,
+    remainingBalance: 145000,
+    status: "active",
+    nextPaymentDate: "2026-07-10T00:00:00.000Z",
+    startDate: "2024-03-10T00:00:00.000Z",
+  },
+  {
+    id: "darlehen_06",
+    userId: currentUser.id,
+    type: "personal",
+    principal: 25000,
+    interestRate: 5.75,
+    termMonths: 36,
+    monthlyPayment: 757.5,
+    remainingBalance: 17850.25,
+    status: "active",
+    nextPaymentDate: "2026-07-25T00:00:00.000Z",
+    startDate: "2025-10-25T00:00:00.000Z",
+  },
+];
+
+export const myLoans = mockLoans;
